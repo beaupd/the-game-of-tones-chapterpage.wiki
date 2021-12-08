@@ -5,4 +5,4 @@ Ik denk het wel om eerste blik, sommige animaties gaan op een andere manier maar
 ## Wat heb ik nodig?
 - Slot icoontjes
 - Audio visueel achtergrond van het prototype
-- Styleguide ik denk dat ik deze zelf maak
+- Styleguide. Ik denk dat ik deze zelf maak
