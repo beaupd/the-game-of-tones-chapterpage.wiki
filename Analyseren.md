@@ -8,5 +8,5 @@ Ik denk het wel om eerste blik, sommige animaties gaan op een andere manier maar
 - Styleguide. Ik denk dat ik deze zelf maak.
 - Hue circle achtergrond van hoofdmenu(onionlayermenu)
 ## Andere vragen
-- Hoort de intro bij chapter 1 of is dit zijn eigen chapter.
+- Hoort de eerste intro bij chapter 1 of is dit zijn eigen chapter, naast dat er natuurlijk bij elke chapter een intro os.
 - Jullie gebruiken een Grijs op een button op de "start" pagina en een paars op de "onboarding" pagina, deze komen niet terug in de huisstijl zouden jullie deze nog kunnen aanleveren of zeggen met welke kleur ik hem zou vervangen vanuit de huisstijl kleuren.
