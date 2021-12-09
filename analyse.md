@@ -3,7 +3,9 @@ Omdat ik bekend ben en beter wil worden met NextJS kies ik er voor om het hierme
 ## Is het mogelijk om het prototype exact na te maken?
 Ik denk het wel om eerste blik, sommige animaties gaan op een andere manier maar ik ga kijken hoever ik kom. Misschien dat ik ook een animatie framework gebruik zoals Framer-Moton
 ## Wat heb ik nodig?
-- Slot icoontjes
-- Audio visueel achtergrond van het prototype
-- Styleguide. Ik denk dat ik deze zelf maak
+- Slot icoontjes. Andere vragen.
+- Audio visueel achtergrond van het prototype.
+- Styleguide. Ik denk dat ik deze zelf maak.
 - Hue circle achtergrond van hoofdmenu(onionlayermenu)
+## Andere vragen
+- Hoort de intro bij chapter 1 of is dit zijn eigen chapter.
