@@ -6,3 +6,4 @@ Ik denk het wel om eerste blik, sommige animaties gaan op een andere manier maar
 - Slot icoontjes
 - Audio visueel achtergrond van het prototype
 - Styleguide. Ik denk dat ik deze zelf maak
+- Hue circle achtergrond van hoofdmenu(onionlayermenu)
