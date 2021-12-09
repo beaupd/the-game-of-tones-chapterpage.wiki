@@ -1,5 +1,5 @@
 ## Hoe ga ik het vorm geven.
-Omdat ik bekend ben en beter wil worden met NextJS kies ik er voor om het hiermee te maken, ook omdat dit een production ready framework en product geeft. Waar in mijn opzicht goed op verder gebouwd kan worden
+Omdat ik bekend ben en beter wil worden met NextJS kies ik er voor om het hiermee te maken, ook omdat dit een production ready framework en product geeft. Waar in mijn opzicht goed op verder gebouwd kan worden. Ik ga een complexe nextjs routing maken waarvan de complexe navigaties uit het prototype worden gegenereerd.
 ## Is het mogelijk om het prototype exact na te maken?
 Ik denk het wel om eerste blik, sommige animaties gaan op een andere manier maar ik ga kijken hoever ik kom. Misschien dat ik ook een animatie framework gebruik zoals Framer-Moton
 ## Wat heb ik nodig?
