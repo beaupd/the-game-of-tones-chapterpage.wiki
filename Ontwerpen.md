@@ -1,4 +1,5 @@
 ## Navigatie flow en file/route paths
-Het prototype van Game of Tones heeft een ingewikkeld navigatie systeem, wat per volumes werkt; Per volume heb je chapters, per chapter heb je subchapters en per subchapter heb je vier lessen van theoretisch naar steeds praktischer gericht. Voor dit project gaan we maar 1 volume weergeven
-
+Het prototype van Game of Tones heeft een ingewikkeld navigatie systeem, wat per volumes werkt; Per volume heb je chapters, per chapter heb je subchapters en per subchapter heb je vier lessen van theoretisch naar steeds praktischer gericht. Voor dit project gaan we maar 1 volume weergeven. In de afbeelding hieronder kan je het design zien van de home navigatie, in de horizontale navigatie dots kan je navigeren per chapter; In de cirkel word de bijbehorende subchapters weergeven.
 ![home navigatie](https://github.com/beaupd/the-game-of-tones-chapterpage/blob/e359648e0b4c97e976b17745376c3985e40a5c53/assets/home_navigatie.png)
+In de afbeelding hieronder is een les weergeven. Rechts midden in het scherm is een verticale navigatie per subchapter, binnen de subchapters zijn dus 4 lessen.
+![vertical dots nav](https://github.com/beaupd/the-game-of-tones-chapterpage/blob/e359648e0b4c97e976b17745376c3985e40a5c53/assets/les_navigatie.png)
